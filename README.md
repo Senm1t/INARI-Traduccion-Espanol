@@ -6,7 +6,7 @@ Traducción no oficial al español para **INARI: The Seven Daughters (Playtest)*
 
 ## Cómo instalar
 
-Esta traducción **no incluye el plugin**: usa el que creó **CatCosYT (mmaaiill)** para su *Language Pack* de INARI (ru / pt / zh), que se basa en [BepInEx](https://github.com/BepInEx/BepInEx). Descarga su pack original desde su [guía en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3851770939) (el enlace de descarga está ahí; autor: [mmaaiill](https://steamcommunity.com/id/MMAAIILL)) y:
+Esta traducción **no incluye el plugin**: usa el que creó **CatCosYT (mmaaiill)** para su *Language Pack* de INARI (ru / pt / zh), que se basa en [BepInEx](https://github.com/BepInEx/BepInEx). Descarga su pack original desde su [guía en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3851770939) (el enlace de descarga está ahí; también hay versiones en [ruso](https://steamcommunity.com/sharedfiles/filedetails/?id=3850837463) y [chino](https://steamcommunity.com/sharedfiles/filedetails/?id=3851772639); autor: [mmaaiill](https://steamcommunity.com/id/MMAAIILL)) y:
 
 1. Instálalo extrayendo su contenido en la carpeta del juego (donde está `Inari.exe`), de modo que `BepInEx` y `winhttp.dll` queden junto al `.exe`.
 2. Copia la carpeta **`Data`** de este repositorio dentro de `BepInEx/plugins/LocalizationRU/`, aceptando reemplazar `locales.json`.
