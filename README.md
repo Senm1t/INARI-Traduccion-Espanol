@@ -8,7 +8,7 @@ Guía en Steam: [Traducción al Español (neutro) — INARI Playtest](https://st
 
 ## Cómo instalar (3 pasos)
 
-1. Descarga `INARI-Espanol-v0.1.0.zip` desde [**Releases**](../../releases/latest). Ya trae todo lo necesario.
+1. Descarga `INARI-Espanol-v0.1.1.zip` desde [**Releases**](../../releases/latest). Ya trae todo lo necesario.
 2. Extrae el contenido en la carpeta del juego (donde está `Inari.exe`).
 3. Abre el juego y elige **Español** en el menú de idioma.
 
