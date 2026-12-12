@@ -2,6 +2,8 @@
 
 Traducción no oficial al español para **INARI: The Seven Daughters (Playtest)**. Cubre menús, opciones, tutorial, diálogos, objetos, informes y comentarios de los NPC (~1.030 textos).
 
+Guía en Steam: [Traducción al Español (neutro) — INARI Playtest](https://steamcommunity.com/sharedfiles/filedetails/?id=3854690553)
+
 > ⚠️ **Aviso importante:** la traducción se hizo con **ayuda de IA** (Claude). Se adaptó al contexto del juego en lugar de traducir palabra por palabra, pero **puede haber frases literales, poco naturales o con errores**, sobre todo en los diálogos. Es una versión inicial y **toda mejora es bienvenida**.
 
 ## Cómo instalar (3 pasos)
