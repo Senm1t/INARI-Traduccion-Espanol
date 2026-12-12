@@ -16,7 +16,7 @@ Traducción no oficial al español para **INARI: The Seven Daughters (Playtest)*
 
 ### Nota sobre el ZIP
 
-Incluye el *Language Pack v0.2.3-Alpha* de **CatCosYT (mmaaiill)** sin modificar (plugin, BepInEx y sus idiomas ru/pt/zh), más esta traducción. Lo revisé: el plugin no usa funciones de red ni ejecuta procesos, solo lee los JSON de idiomas y cambia textos y fuentes dentro del juego. El plugin **no es mío** y no tengo licencia del autor para redistribuirlo: si mmaaiill pide retirarlo, se quitará del Release. Todo el crédito técnico es suyo.
+Incluye el *Language Pack v0.2.3-Alpha* de **CatCosYT (mmaaiill)** sin modificar (plugin, BepInEx y sus idiomas ru/pt/zh), más esta traducción. Se revisó antes de incluirlo (sin descompilarlo por completo): no se encontraron referencias a conexiones de red ni a ejecución de programas; el plugin lee los JSON de idiomas y cambia textos y fuentes dentro del juego. El plugin **no es mío** y no tengo licencia del autor para redistribuirlo: si mmaaiill pide retirarlo, se quitará del Release. Todo el crédito técnico es suyo.
 
 Si prefieres bajar el plugin directo de su autor, usa su [guía en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3851770939) ([perfil](https://steamcommunity.com/id/MMAAIILL)) y luego copia la carpeta **`Data`** de este repositorio dentro de `BepInEx/plugins/LocalizationRU/`, aceptando reemplazar `locales.json`.
 
@@ -34,7 +34,7 @@ Archivos: `UITable` (menús), `DialogueTable` (diálogos), `ItemTable` (objetos 
 ## Créditos
 
 - Plugin y estructura del pack: **CatCosYT (mmaaiill)**, basado en **BepInEx** (LGPL-2.1), con Harmony, MonoMod y Mono.Cecil (MIT) y Unity Doorstop, cada uno con su propia licencia.
-- Traducción al español: realizada con IA (Claude) y revisada por la comunidad.
+- Traducción al español: **Senm1t**, hecha con ayuda de IA (Claude). Abierta a correcciones de la comunidad.
 - Juego: INARI: The Seven Daughters, de sus respectivos creadores. Proyecto de fans, sin relación oficial.
 
 Licencia de la traducción: [CC BY-NC 4.0](LICENSE).
