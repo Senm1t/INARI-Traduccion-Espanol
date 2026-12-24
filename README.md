@@ -8,7 +8,7 @@ Guía en Steam: [Traducción al Español (neutro) — INARI Playtest](https://st
 
 ## Cómo instalar (3 pasos)
 
-1. Descarga `INARI-Espanol-v0.1.1.zip` desde [**Releases**](../../releases/latest). Ya trae todo lo necesario.
+1. Descarga `INARI-Espanol-v0.1.2.zip` desde [**Releases**](../../releases/latest). Ya trae todo lo necesario.
 2. Extrae el contenido en la carpeta del juego (donde está `Inari.exe`).
 3. Abre el juego y elige **Español** en el menú de idioma.
 
@@ -18,9 +18,11 @@ Guía en Steam: [Traducción al Español (neutro) — INARI Playtest](https://st
 
 ### Nota sobre el ZIP
 
-Incluye el *Language Pack v0.2.3-Alpha* de **CatCosYT (mmaaiill)** sin modificar (plugin, BepInEx y sus idiomas ru/pt/zh), más esta traducción. Se revisó antes de incluirlo (sin descompilarlo por completo): no se encontraron referencias a conexiones de red ni a ejecución de programas; el plugin lee los JSON de idiomas y cambia textos y fuentes dentro del juego. El plugin **no es mío** y no tengo licencia del autor para redistribuirlo: si mmaaiill pide retirarlo, se quitará del Release. Todo el crédito técnico es suyo.
+Incluye el *Language Pack v0.2.6-Alpha* de **CatCosYT (mmaaiill)** (plugin, BepInEx y sus idiomas ru/pt/zh), con esta traducción en su última versión. El plugin tiene licencia **MIT** (va incluida como `LICENSE-LanguagePack.txt`) y el autor está de acuerdo con que se incluya aquí. Todo el crédito técnico es suyo.
 
-Si prefieres bajar el plugin directo de su autor, usa su [guía en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3851770939) ([perfil](https://steamcommunity.com/id/MMAAIILL)) y luego copia la carpeta **`Data`** de este repositorio dentro de `BepInEx/plugins/LocalizationRU/`, aceptando reemplazar `locales.json`.
+Se revisó antes de incluirlo (sin descompilarlo por completo): lee los JSON de idiomas y cambia textos y fuentes dentro del juego. Desde la v0.2.4 además **busca actualizaciones**: al abrir el juego consulta un archivo del autor en GitHub y, si hay versión nueva, muestra un aviso con un botón que abre la página de descarga. No descarga ni instala nada por sí solo. Si no lo quieres, pon `CheckForUpdates = false` en `BepInEx/config/com.localization.ru.cfg`.
+
+El pack oficial de mmaaiill también trae este español: puedes bajarlo directo de su [GitHub](https://github.com/CatCosYT/Language-Pack-RU-PT-ZH-CN---INARI-The-Seven-Daughters/releases/latest) o de su [guía en Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3851770939). Si aquí hay correcciones más nuevas que aún no están en su pack, copia la carpeta **`Data`** de este repositorio dentro de `BepInEx/plugins/LocalizationRU/`, aceptando reemplazar los archivos.
 
 ## Cómo ayudar a mejorarla
 
